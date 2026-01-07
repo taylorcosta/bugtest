@@ -1,2 +1,2 @@
 test
-story-1 closed
+story-1 closed 1
